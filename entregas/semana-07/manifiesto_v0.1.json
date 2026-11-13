@@ -1,0 +1,31 @@
+{
+  "fecha_utc": "2026-11-13T22:40:16.886236+00:00",
+  "estado": "BORRADOR - pendiente de revision del equipo",
+  "build": "s7-v0.1",
+  "nombre_base": "TISG_E01_S07_ArquitecturaTecnica_v0.1_BORRADOR",
+  "sha256": {
+    "arquitectura/semana-07/figura-01-contexto-y-fronteras.pdf": "7579a7cd5d0d5cd23354632b8c4d762ad243c69d211e6bc08d4d7de2eb0874aa",
+    "arquitectura/semana-07/figura-01-contexto-y-fronteras.png": "16e0e7ee60f6d078f82537954279418a5ea8350884d7c3af83cabf651df9daf1",
+    "arquitectura/semana-07/figura-01-contexto-y-fronteras.svg": "a90de725bbd9a52b6d8201f2d652bac0dbf94eecbbd0813df65ef1601d4412e1",
+    "arquitectura/semana-07/figura-02-arquitectura-as-is.pdf": "efca5daa66e8750fb04e2822bd3a222eaf7cbe737cb200bd7f402a6e4425d971",
+    "arquitectura/semana-07/figura-02-arquitectura-as-is.png": "adb7f4186be4c2a8cc2904fd1e088711f51beaee28297f14763504c2e32e1aa6",
+    "arquitectura/semana-07/figura-02-arquitectura-as-is.svg": "ed804f49e5d9822b78560f2e1fba1e7a9a7b117614c16f38da5f50a09b4912d5",
+    "arquitectura/semana-07/figura-03-modelo-de-datos-as-is.pdf": "30c6edc342483a2a5df3d6fc40de46ca2e858af38239233857fe3767c7d26c34",
+    "arquitectura/semana-07/figura-03-modelo-de-datos-as-is.png": "b01766a65f6dfa149ec1d53a9d5091c1ef1ea8902544690470107bdeba9f76cc",
+    "arquitectura/semana-07/figura-03-modelo-de-datos-as-is.svg": "69edc756e0daccf5a8ba5a753da64d7529d03699d13c88a556dd7a8942fa868e",
+    "arquitectura/semana-07/figura-04-arquitectura-to-be.pdf": "b29cec1a656d448588462958dabe28895334f887ec86912bdb3f850894df224b",
+    "arquitectura/semana-07/figura-04-arquitectura-to-be.png": "338228de17becbeb1d01729365b7c64e30acdb22a4d5d49aeed9301268a6d184",
+    "arquitectura/semana-07/figura-04-arquitectura-to-be.svg": "52b5e74a4fc26d676337790e372fb0383c4eda4aea50366653792f85066fd1bf",
+    "arquitectura/semana-07/figura-05-modelo-analitico.pdf": "16e9cb1dee184b85b50193f57141b05cf00f9fc14648d64ab7cedfd5741a8962",
+    "arquitectura/semana-07/figura-05-modelo-analitico.png": "bd33ddf8393f7ce6eefcd5ceb9d5d39dd647042d63ec11a3db4cd3de5829214b",
+    "arquitectura/semana-07/figura-05-modelo-analitico.svg": "12148c6ee7496f63a1fc31d2a785d0fdbcfd1571c974871cf390c0e6e77f7448",
+    "arquitectura/semana-07/figura-06-mapa-de-dependencias.pdf": "b4469e68eeb7193e18bae1794712bbe2a09acc4a565e35f9568991bbbd56a132",
+    "arquitectura/semana-07/figura-06-mapa-de-dependencias.png": "3a75b08751d437677a0edbef5626a2545af4cdbbe5125a328ac91fd785b55a21",
+    "arquitectura/semana-07/figura-06-mapa-de-dependencias.svg": "49d008acb98ff7b6e93d408963cc72755d1e9ba605cb5966580609377a59d08b",
+    "documentos/proyecto/Semana7_Arquitectura_Tecnica_v0.1.md": "30b583a0819207c2679912a2848d7606c1535af9fae9b25ec27f62860668901e",
+    "entregas/semana-07/README.md": "f4fa04d341bf4d75bdc4b427ad3086999d63a4153e9878e7b0638ceb71062060",
+    "entregas/semana-07/TISG_E01_S07_ArquitecturaTecnica_v0.1_BORRADOR.docx": "e4554f93ab07d346719733c65fdbe55f7a5f422ecbf6285b6ca1ffab3864ffe1",
+    "entregas/semana-07/TISG_E01_S07_ArquitecturaTecnica_v0.1_BORRADOR.pdf": "2a11eba1e7ad466eec840f5d6f7c890e72d4be0d1562134661224da169129f79",
+    "fuentes/semana-07/VERIFICACION_FUENTES.md": "e9c409f81581265fe12694f1797bc1612455638662d0a3bf0542e2df2e0f8bec"
+  }
+}
