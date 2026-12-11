@@ -97,6 +97,7 @@ La distribución identifica aportes principales, pero los cuatro integrantes son
 | [05](entregas/semana-05/revision-v1.2/) | Hito I revisado: ERP propio y TO-BE mínimo | v1.2 | PDF/DOCX, registros y diagramas; validación humana pendiente |
 | [06](entregas/semana-06/) | AI-Native SDLC | Borrador | Revisión humana pendiente |
 | [09](entregas/semana-09/) | DevSecOps y cadena de suministro | v0.1 | Borrador con SBOM sintético validado |
+| [11](entregas/semana-11/) | Arquitectura de datos y conocimiento | v0.1 | Borrador; diseño conceptual, revisión humana pendiente |
 
 Consultar el [índice actual](entregas/INDICE_ACTUAL.md): complementa los manifiestos históricos sin modificarlos e identifica PDFs existentes y revisiones posteriores.
 
@@ -131,3 +132,8 @@ No constituye aprobación humana ni modifica el estado del Hito I.
 
 - [Paquete DevSecOps: informe, pipeline y SBOM](entregas/semana-09/README.md).
 - [Insumos para la exposición técnica](entregas/semana-09/INSUMOS_DIAPOSITIVAS.md).
+
+## Semana 11 — borrador técnico, revisión humana pendiente
+
+- [Paquete de arquitectura de datos: informe, diagramas y matriz de linaje](entregas/semana-11/README.md).
+- [Insumos para la exposición técnica](entregas/semana-11/INSUMOS_DIAPOSITIVAS.md).

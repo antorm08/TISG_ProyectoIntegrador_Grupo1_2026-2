@@ -1,0 +1,21 @@
+{
+  "fecha_utc": "2026-12-11T22:05:22+00:00",
+  "estado": "BORRADOR - pendiente de revision del equipo",
+  "build": "s11-v0.1",
+  "nombre_base": "TISG_E01_S11_ArquitecturaDatos_v0.1_2026-12-11",
+  "sha256": {
+    "arquitectura/semana-11/figura-01-arquitectura-de-datos.pdf": "6ec6ca15b96097fdf7e13d11500a87df6fea5cb084df38d19e96ccfa068dc57b",
+    "arquitectura/semana-11/figura-01-arquitectura-de-datos.png": "e7ca4032cc423a502f379687be46541f39b5ba1fb626e1e7094551a8fe1f1268",
+    "arquitectura/semana-11/figura-01-arquitectura-de-datos.svg": "2ba55c479f6a1066efd37e60e0b74b8c8466d71a3d8c42153b48cdf20ff4b8bf",
+    "arquitectura/semana-11/figura-02-modelo-analitico-v02.pdf": "e5c8d9644265f687f4ca678706dc356c339cb0e206cefe4153580faa2a692bbb",
+    "arquitectura/semana-11/figura-02-modelo-analitico-v02.png": "2c2b15db382e06c76ccd4c266a29f54dd3033057a5608ba04a113fb41817a5e7",
+    "arquitectura/semana-11/figura-02-modelo-analitico-v02.svg": "3e1d55aae9291998807e95a8d73335827acc53aff6fb3585cfa3e5da7bc789b1",
+    "arquitectura/semana-11/figura-03-flujo-y-linaje.pdf": "107b8dfa0ba593865f75f34107bae93ee8626ac4413d97034433cd4db8f5ae77",
+    "arquitectura/semana-11/figura-03-flujo-y-linaje.png": "f465c01d096493054b088e59e7718cb1a60a6fec9327efae2104447b17faa0ea",
+    "arquitectura/semana-11/figura-03-flujo-y-linaje.svg": "1eee4d707dbab6fd69b3f8e527ee72c68dbe3a9e8bb7143ce0440cb83d569b1e",
+    "documentos/proyecto/generar_semana11.py": "758a3babc5bfd014a6f183e4878ce062d65dc45f3b0adb4e803997007123685f",
+    "documentos/proyecto/Semana11_Arquitectura_Datos_v0.1.md": "e5d26c4370533cdd51cfc015dba0f383543b79e624555bf19749ef343eb639b5",
+    "entregas/semana-11/borrador-v0.1/TISG_E01_S11_ArquitecturaDatos_v0.1_2026-12-11.docx": "7b4ba0942ace20c2eb5c7d58be9b54d1a15228d8f61dca714adaa2bb14818384",
+    "entregas/semana-11/borrador-v0.1/TISG_E01_S11_ArquitecturaDatos_v0.1_2026-12-11.pdf": "c781b6b8c761e893ae9ce77a8d825a70222d528288f9e8682e8a6b96f90a2c9a"
+  }
+}
