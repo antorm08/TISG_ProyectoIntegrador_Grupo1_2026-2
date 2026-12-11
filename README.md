@@ -95,7 +95,8 @@ La distribución identifica aportes principales, pero los cuatro integrantes son
 | [03](entregas/semana-03/) | Stakeholders, madurez y plan de adopción | v1.0 histórica + revisión v1.2 | Instrumento propio; ND donde falta sustento, no entrevistas simuladas |
 | [04](entregas/semana-04/) | Problema, propuesta de valor, hipótesis y PoC | v1.0 histórica + diseño v1.2 | Baseline independiente diseñado; resultado histórico no se transfiere al nuevo método |
 | [05](entregas/semana-05/revision-v1.2/) | Hito I revisado: ERP propio y TO-BE mínimo | v1.2 | PDF/DOCX, registros y diagramas; validación humana pendiente |
-| 06–14 | Según cronograma del curso | — | Pendiente |
+| [06](entregas/semana-06/) | AI-Native SDLC | Borrador | Revisión humana pendiente |
+| [09](entregas/semana-09/) | DevSecOps y cadena de suministro | v0.1 | Borrador con SBOM sintético validado |
 
 Consultar el [índice actual](entregas/INDICE_ACTUAL.md): complementa los manifiestos históricos sin modificarlos e identifica PDFs existentes y revisiones posteriores.
 
@@ -125,3 +126,8 @@ El [verificador v1.2 original](documentos/proyecto/verificar_hito_v12.py) se con
 
 Primera versión: 48/48 pruebas, sin comparación manual ni ahorro demostrado.
 No constituye aprobación humana ni modifica el estado del Hito I.
+
+## Semana 9 — borrador técnico, revisión humana pendiente
+
+- [Paquete DevSecOps: informe, pipeline y SBOM](entregas/semana-09/README.md).
+- [Insumos para la exposición técnica](entregas/semana-09/INSUMOS_DIAPOSITIVAS.md).

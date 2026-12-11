@@ -1,0 +1,59 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:composer/grupo1/demo-s09@0.1.0",
+      "name": "grupo1/demo-s09",
+      "version": "0.1.0",
+      "purl": "pkg:composer/grupo1/demo-s09@0.1.0",
+      "description": "Ejemplo académico sintético; no inventario del ERP."
+    },
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "generar_sbom.py",
+          "version": "0.1.0"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/demostracion/catalogo-unidades@2.0.0",
+      "name": "demostracion/catalogo-unidades",
+      "version": "2.0.0",
+      "purl": "pkg:composer/demostracion/catalogo-unidades@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/demostracion/validador-unidades@1.2.0",
+      "name": "demostracion/validador-unidades",
+      "version": "1.2.0",
+      "purl": "pkg:composer/demostracion/validador-unidades@1.2.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:composer/grupo1/demo-s09@0.1.0",
+      "dependsOn": [
+        "pkg:composer/demostracion/validador-unidades@1.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:composer/demostracion/catalogo-unidades@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:composer/demostracion/validador-unidades@1.2.0",
+      "dependsOn": [
+        "pkg:composer/demostracion/catalogo-unidades@2.0.0"
+      ]
+    }
+  ]
+}

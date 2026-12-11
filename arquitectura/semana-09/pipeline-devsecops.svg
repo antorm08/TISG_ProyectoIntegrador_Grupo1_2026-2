@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Pipeline conceptual de entrega segura</title>
+  <desc id="descripcion">Del commit a la operación, pasando por revisión, construcción, preproducción y aprobación de producción. Los puntos de control G1 a G4 detienen la promoción si no hay evidencia suficiente.</desc>
+  <rect width="1200" height="690" fill="#f0f5f8"/>
+  <rect width="1200" height="109" fill="#15334b"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="49" font-size="34" font-weight="bold" fill="#fff">Pipeline conceptual de entrega segura</text>
+    <text x="42" y="84" font-size="20" fill="#d9e9f2">Semana 9 · Grupo 1 · Validación de costos y metrados · v0.1 · 11/12/2026</text>
+    <g fill="#fff" stroke="#90a8ba" stroke-width="2">
+      <rect x="42" y="140" width="336" height="134" rx="12"/>
+      <rect x="432" y="140" width="336" height="134" rx="12"/>
+      <rect x="822" y="140" width="336" height="134" rx="12"/>
+      <rect x="822" y="342" width="336" height="134" rx="12"/>
+      <rect x="432" y="342" width="336" height="134" rx="12"/>
+      <rect x="42" y="342" width="336" height="134" rx="12"/>
+    </g>
+    <g fill="none" stroke="#17675b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M386 205 H422 M411 196 L422 205 L411 214"/>
+      <path d="M776 205 H812 M801 196 L812 205 L801 214"/>
+      <path d="M990 284 V332 M981 321 L990 332 L999 321"/>
+      <path d="M814 408 H778 M789 399 L778 408 L789 417"/>
+      <path d="M424 408 H388 M399 399 L388 408 L399 417"/>
+    </g>
+    <g font-size="22" font-weight="bold" fill="#15334b">
+      <text x="61" y="176">01 · Commit</text>
+      <text x="451" y="176">02 · PR / G1</text>
+      <text x="841" y="176">03 · Build / G2</text>
+      <text x="841" y="378">04 · Preproducción / G3</text>
+      <text x="451" y="378">05 · Producción / G4</text>
+      <text x="61" y="378">06 · Operación</text>
+    </g>
+    <g font-size="18" fill="#2a475d">
+      <text x="61" y="212">Cambio pequeño y trazable</text>
+      <text x="61" y="243">Regla nueva de validación del lote</text>
+      <text x="451" y="212">SAST, SCA, secretos y pruebas</text>
+      <text x="451" y="243">Revisión independiente; IaC si aplica</text>
+      <text x="841" y="212">Artefacto, digest y SBOM</text>
+      <text x="841" y="243">Atestación si está habilitada</text>
+      <text x="841" y="414">Lotes sintéticos y recuperación</text>
+      <text x="841" y="445">DAST web si aplica</text>
+      <text x="451" y="414">Aprobación independiente</text>
+      <text x="451" y="445">Promoción por el mismo digest</text>
+      <text x="61" y="414">Salud, alertas y dependencias</text>
+      <text x="61" y="445">Pausa, reversión y conciliación</text>
+    </g>
+    <rect x="42" y="511" width="1116" height="110" rx="11" fill="#dcece8"/>
+    <text x="65" y="546" font-size="21" font-weight="bold" fill="#13483f">Si falla un control obligatorio, se detiene la promoción.</text>
+    <text x="65" y="581" font-size="19" fill="#244a46">Evidencia: commit → ejecución CI → digest y SBOM → aprobación → registro de despliegue</text>
+    <text x="42" y="657" font-size="17" fill="#38556a">G1–G4: gates · Flechas: orden de promoción · Elaboración propia · Diseño propuesto</text>
+  </g>
+</svg>
